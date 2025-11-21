@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "258625752302",
+    "project_id": "sadeqi-81e10",
+    "storage_bucket": "sadeqi-81e10.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:258625752302:android:02bbdc2c795b07a8d937ff",
+        "android_client_info": {
+          "package_name": "app.iih.myfriend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1pAkpazeEWrnP9_yuRl5zSM82T_e_lxQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:258625752302:android:d47919260430772fd937ff",
+        "android_client_info": {
+          "package_name": "com.example.myfriend_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1pAkpazeEWrnP9_yuRl5zSM82T_e_lxQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
